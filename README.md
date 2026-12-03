@@ -23,6 +23,7 @@ A full-stack log parsing and analysis platform designed to ingest, parse, store,
 | **Backend** | Python 3.10+, FastAPI, Uvicorn |
 | **Databases** | MySQL, MongoDB |
 | **Data / ORM** | Pandas, SQLAlchemy, PyMongo |
+|**Tools | Databricks |
 
 ---
 
